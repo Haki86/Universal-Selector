@@ -1,0 +1,26 @@
+.Academy{
+color: darkmagenta;
+
+}
+.name{
+color: chartreuse;
+
+}
+#myself{
+    color: darkblue;
+}
+#fav{
+    color: green;
+}
+#food{
+    color: red;
+}
+#topic{
+    color: yellowgreen;
+}
+*{
+    color: darkred;
+}
+
+
+
